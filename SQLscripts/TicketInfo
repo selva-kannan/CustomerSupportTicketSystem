@@ -1,0 +1,14 @@
+CREATE TABLE TicketInfo (
+    TicketId INT PRIMARY KEY IDENTITY(1,1),
+    TicketDesc NVARCHAR(500) NOT NULL,
+    TicketStatusId INT NOT NULL,
+    CreatedUserId INT NOT NULL,
+    CreatedOn DATE NOT NULL,
+    UpdatedUserId INT NOT NULL,
+    UpdatedOn DATE NOT NULL,
+    PriorityId INT NOT NULL,
+    CONSTRAINT FK_TicketInfo_TicketStatusId FOREIGN KEY (TicketStatusId) REFERENCES TicketStatus(TicketStatusId),
+    CONSTRAINT FK_TicketInfo_CreatedUserId FOREIGN KEY (CreatedUserId) REFERENCES Users(UserId),
+    CONSTRAINT FK_TicketInfo_UpdatedUserId FOREIGN KEY (UpdatedUserId) REFERENCES Users(UserId),
+    CONSTRAINT FK_TicketInfo_PriorityId FOREIGN KEY (PriorityId) REFERENCES Priority(PriorityId)
+);

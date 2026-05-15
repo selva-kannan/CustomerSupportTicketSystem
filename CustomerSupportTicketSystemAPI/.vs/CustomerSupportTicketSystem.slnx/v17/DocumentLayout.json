@@ -1,0 +1,185 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Code\\CustomerSupportTicketSystem\\CustomerSupportTicketSystemAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2FF71CAB-5293-E27D-26F5-D0E8E42A3D48}|CustomerSupportTicketSystem.csproj|c:\\code\\customersupportticketsystem\\customersupportticketsystemapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2FF71CAB-5293-E27D-26F5-D0E8E42A3D48}|CustomerSupportTicketSystem.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FF71CAB-5293-E27D-26F5-D0E8E42A3D48}|CustomerSupportTicketSystem.csproj|c:\\code\\customersupportticketsystem\\customersupportticketsystemapi\\applicationdbcontext\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FF71CAB-5293-E27D-26F5-D0E8E42A3D48}|CustomerSupportTicketSystem.csproj|solutionrelative:applicationdbcontext\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FF71CAB-5293-E27D-26F5-D0E8E42A3D48}|CustomerSupportTicketSystem.csproj|c:\\code\\customersupportticketsystem\\customersupportticketsystemapi\\controllers\\ticketinfocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FF71CAB-5293-E27D-26F5-D0E8E42A3D48}|CustomerSupportTicketSystem.csproj|solutionrelative:controllers\\ticketinfocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FF71CAB-5293-E27D-26F5-D0E8E42A3D48}|CustomerSupportTicketSystem.csproj|c:\\code\\customersupportticketsystem\\customersupportticketsystemapi\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FF71CAB-5293-E27D-26F5-D0E8E42A3D48}|CustomerSupportTicketSystem.csproj|solutionrelative:controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FF71CAB-5293-E27D-26F5-D0E8E42A3D48}|CustomerSupportTicketSystem.csproj|c:\\code\\customersupportticketsystem\\customersupportticketsystemapi\\service\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FF71CAB-5293-E27D-26F5-D0E8E42A3D48}|CustomerSupportTicketSystem.csproj|solutionrelative:service\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FF71CAB-5293-E27D-26F5-D0E8E42A3D48}|CustomerSupportTicketSystem.csproj|c:\\code\\customersupportticketsystem\\customersupportticketsystemapi\\model\\emailconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FF71CAB-5293-E27D-26F5-D0E8E42A3D48}|CustomerSupportTicketSystem.csproj|solutionrelative:model\\emailconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FF71CAB-5293-E27D-26F5-D0E8E42A3D48}|CustomerSupportTicketSystem.csproj|c:\\code\\customersupportticketsystem\\customersupportticketsystemapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FF71CAB-5293-E27D-26F5-D0E8E42A3D48}|CustomerSupportTicketSystem.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FF71CAB-5293-E27D-26F5-D0E8E42A3D48}|CustomerSupportTicketSystem.csproj|c:\\code\\customersupportticketsystem\\customersupportticketsystemapi\\customersupportticketsystem.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{2FF71CAB-5293-E27D-26F5-D0E8E42A3D48}|CustomerSupportTicketSystem.csproj|solutionrelative:customersupportticketsystem.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FF71CAB-5293-E27D-26F5-D0E8E42A3D48}|CustomerSupportTicketSystem.csproj|c:\\code\\customersupportticketsystem\\customersupportticketsystemapi\\controllers\\prioritycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FF71CAB-5293-E27D-26F5-D0E8E42A3D48}|CustomerSupportTicketSystem.csproj|solutionrelative:controllers\\prioritycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FF71CAB-5293-E27D-26F5-D0E8E42A3D48}|CustomerSupportTicketSystem.csproj|c:\\code\\customersupportticketsystem\\customersupportticketsystemapi\\model\\ticketinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FF71CAB-5293-E27D-26F5-D0E8E42A3D48}|CustomerSupportTicketSystem.csproj|solutionrelative:model\\ticketinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Code\\CustomerSupportTicketSystem\\CustomerSupportTicketSystemAPI\\Service\\EmailService.cs",
+              "RelativeDocumentMoniker": "Service\\EmailService.cs",
+              "ToolTip": "C:\\Code\\CustomerSupportTicketSystem\\CustomerSupportTicketSystemAPI\\Service\\EmailService.cs",
+              "RelativeToolTip": "Service\\EmailService.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAD4vxoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T10:21:08.222Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "C:\\Code\\CustomerSupportTicketSystem\\CustomerSupportTicketSystemAPI\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "Controllers\\LoginController.cs",
+              "ToolTip": "C:\\Code\\CustomerSupportTicketSystem\\CustomerSupportTicketSystemAPI\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "Controllers\\LoginController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T07:06:00.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Code\\CustomerSupportTicketSystem\\CustomerSupportTicketSystemAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Code\\CustomerSupportTicketSystem\\CustomerSupportTicketSystemAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T07:03:19.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TicketInfoController.cs",
+              "DocumentMoniker": "C:\\Code\\CustomerSupportTicketSystem\\CustomerSupportTicketSystemAPI\\Controllers\\TicketInfoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TicketInfoController.cs",
+              "ToolTip": "C:\\Code\\CustomerSupportTicketSystem\\CustomerSupportTicketSystemAPI\\Controllers\\TicketInfoController.cs",
+              "RelativeToolTip": "Controllers\\TicketInfoController.cs",
+              "ViewState": "AgIAAKQAAAAAAAAAAAAIwMAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T07:18:49.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Code\\CustomerSupportTicketSystem\\CustomerSupportTicketSystemAPI\\ApplicationDBContext\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ApplicationDBContext\\AppDbContext.cs",
+              "ToolTip": "C:\\Code\\CustomerSupportTicketSystem\\CustomerSupportTicketSystemAPI\\ApplicationDBContext\\AppDbContext.cs",
+              "RelativeToolTip": "ApplicationDBContext\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T07:01:59.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Code\\CustomerSupportTicketSystem\\CustomerSupportTicketSystemAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Code\\CustomerSupportTicketSystem\\CustomerSupportTicketSystemAPI\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-10T07:21:07.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmailConfig.cs",
+              "DocumentMoniker": "C:\\Code\\CustomerSupportTicketSystem\\CustomerSupportTicketSystemAPI\\Model\\EmailConfig.cs",
+              "RelativeDocumentMoniker": "Model\\EmailConfig.cs",
+              "ToolTip": "C:\\Code\\CustomerSupportTicketSystem\\CustomerSupportTicketSystemAPI\\Model\\EmailConfig.cs",
+              "RelativeToolTip": "Model\\EmailConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T10:21:00.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CustomerSupportTicketSystem",
+              "DocumentMoniker": "C:\\Code\\CustomerSupportTicketSystem\\CustomerSupportTicketSystemAPI\\CustomerSupportTicketSystem.csproj",
+              "RelativeDocumentMoniker": "CustomerSupportTicketSystem.csproj",
+              "ToolTip": "C:\\Code\\CustomerSupportTicketSystem\\CustomerSupportTicketSystemAPI\\CustomerSupportTicketSystem.csproj",
+              "RelativeToolTip": "CustomerSupportTicketSystem.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-16T07:36:43.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PriorityController.cs",
+              "DocumentMoniker": "C:\\Code\\CustomerSupportTicketSystem\\CustomerSupportTicketSystemAPI\\Controllers\\PriorityController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PriorityController.cs",
+              "ToolTip": "C:\\Code\\CustomerSupportTicketSystem\\CustomerSupportTicketSystemAPI\\Controllers\\PriorityController.cs",
+              "RelativeToolTip": "Controllers\\PriorityController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAD4vyUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T06:26:07.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TicketInfo.cs",
+              "DocumentMoniker": "C:\\Code\\CustomerSupportTicketSystem\\CustomerSupportTicketSystemAPI\\Model\\TicketInfo.cs",
+              "RelativeDocumentMoniker": "Model\\TicketInfo.cs",
+              "ToolTip": "C:\\Code\\CustomerSupportTicketSystem\\CustomerSupportTicketSystemAPI\\Model\\TicketInfo.cs",
+              "RelativeToolTip": "Model\\TicketInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T07:00:21.949Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

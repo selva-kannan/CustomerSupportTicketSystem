@@ -1,0 +1,9 @@
+CREATE TABLE TicketStatus (
+    TicketStatusId INT PRIMARY KEY IDENTITY(1,1),
+    TicketStatusDesc VARCHAR(255) NOT NULL
+);
+
+INSERT INTO TicketStatus (TicketStatusDesc) VALUES ('Open');
+INSERT INTO TicketStatus (TicketStatusDesc) VALUES ('In Progress');
+INSERT INTO TicketStatus (TicketStatusDesc) VALUES ('Resolved');
+INSERT INTO TicketStatus (TicketStatusDesc) VALUES ('Closed');

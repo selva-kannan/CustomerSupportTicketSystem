@@ -1,0 +1,9 @@
+CREATE TABLE Users (
+    UserId INT PRIMARY KEY IDENTITY(1,1),
+    UserName NVARCHAR(100) NOT NULL,
+    UserRoleId INT NOT NULL,
+    UserEmail NVARCHAR(255) NOT NULL,
+    Password NVARCHAR(255) NOT NULL
+);
+
+ALTER TABLE Users ADD CONSTRAINT FK_Users_UserRoleId FOREIGN KEY (UserRoleId) REFERENCES UserRole(UserRoleId);

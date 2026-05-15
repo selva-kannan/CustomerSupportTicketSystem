@@ -1,0 +1,73 @@
+{
+  "dependencies": {
+    "mssql2": {
+      "restored": true,
+      "restoreTime": "2026-04-16T07:40:38.3627417Z"
+    },
+    "apis1": {
+      "restored": true,
+      "restoreTime": "2026-04-16T07:29:42.6681567Z"
+    },
+    "mssql1": {
+      "restored": false,
+      "restoreTime": "2026-04-16T09:50:34.3782311Z"
+    }
+  },
+  "parameters": {
+    "mssql1.subscriptionId": {
+      "Name": "mssql1.subscriptionId",
+      "Type": "subscription",
+      "Value": "dadec41a-affb-4234-a911-87cfa2f45b98"
+    },
+    "mssql1.resourceGroupLocation": {
+      "Name": "mssql1.resourceGroupLocation",
+      "Type": "location",
+      "Value": "centralindia"
+    },
+    "CustomerSupportTicketSystem.resourceGroupName": {
+      "Name": "CustomerSupportTicketSystem.resourceGroupName",
+      "Type": "resourceGroup",
+      "Value": "Selvarg"
+    },
+    "mssql1.resourceGroupName": {
+      "Name": "mssql1.resourceGroupName",
+      "Type": "resourceGroup",
+      "Value": "Selvarg"
+    },
+    "apis1.resourceGroupLocation": {
+      "Name": "apis1.resourceGroupLocation",
+      "Type": "location",
+      "Value": "centralindia"
+    },
+    "CustomerSupportTicketSystem.subscriptionId": {
+      "Name": "CustomerSupportTicketSystem.subscriptionId",
+      "Type": "subscription",
+      "Value": "dadec41a-affb-4234-a911-87cfa2f45b98"
+    },
+    "apis1.resourceGroupName": {
+      "Name": "apis1.resourceGroupName",
+      "Type": "resourceGroup",
+      "Value": "Selvarg"
+    },
+    "apis1.subscriptionId": {
+      "Name": "apis1.subscriptionId",
+      "Type": "subscription",
+      "Value": "dadec41a-affb-4234-a911-87cfa2f45b98"
+    },
+    "CustomerSupportTicketSystem.resourceGroupLocation": {
+      "Name": "CustomerSupportTicketSystem.resourceGroupLocation",
+      "Type": null,
+      "Value": "centralindia"
+    },
+    "CustomerSupportTicketSystem.resourceName": {
+      "Name": "CustomerSupportTicketSystem.resourceName",
+      "Type": null,
+      "Value": "CustomerSupportTicketSystem"
+    },
+    "mssql1.serviceConnectorResourceGroupName": {
+      "Name": "mssql1.serviceConnectorResourceGroupName",
+      "Type": "resourceGroup",
+      "Value": "Selvarg"
+    }
+  }
+}

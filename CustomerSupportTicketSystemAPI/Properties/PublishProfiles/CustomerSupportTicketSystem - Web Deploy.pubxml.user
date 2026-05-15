@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+This file is used by the publish/package process of your Web project. You can customize the behavior of this process
+by editing this MSBuild file. In order to learn more about this please visit https://go.microsoft.com/fwlink/?LinkID=208121. 
+-->
+<Project>
+  <PropertyGroup>
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+    <History>True|2026-04-16T11:30:00.0758778Z||;False|2026-04-16T12:41:42.8511718+05:30||;False|2026-04-16T12:01:08.8184522+05:30||;False|2026-04-16T11:58:35.6799240+05:30||;False|2026-04-16T11:57:38.0676540+05:30||;False|2026-04-16T11:54:14.9930458+05:30||;True|2026-04-15T11:45:11.8484806+05:30||;False|2026-04-15T11:15:49.4838525+05:30||;False|2026-04-15T11:14:44.1216018+05:30||;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+  <ItemGroup>
+    <AzureDBConnectionStrings Include="Data Source=azsupportticketsystemdbserver.database.windows.net,1433;Initial Catalog=AzSupportTicketSystem;Authentication=ActiveDirectoryManagedIdentity" />
+    <AzureDBConnectionStrings Include="Data Source=ticketsysdb.database.windows.net,1433;Initial Catalog=SupportTicketSystemdb;Authentication=ActiveDirectoryManagedIdentity" />
+    <AzureDBConnectionStrings Include="REDACTED" />
+    <AzureDBConnectionStrings Include="Server=tcp:azsupportticketsystemdbserver.database.windows.net;Authentication=Active Directory Default;Database=AzSupportTicketSystem" />
+    <AzureDBConnectionStrings Include="Server=tcp:ticketsysdb.database.windows.net;Authentication=Active Directory Default;Database=SupportTicketSystemdb" />
+  </ItemGroup>
+</Project>

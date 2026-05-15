@@ -1,0 +1,8 @@
+CREATE TABLE Priority (
+    PriorityId INT  PRIMARY KEY IDENTITY(1,1),
+    PriorityDesc VARCHAR(255) NOT NULL
+);
+INSERT INTO Priority (PriorityDesc) VALUES ('Low');
+INSERT INTO Priority (PriorityDesc) VALUES ('Medium');
+INSERT INTO Priority (PriorityDesc) VALUES ('High');
+INSERT INTO Priority (PriorityDesc) VALUES ('Critical');

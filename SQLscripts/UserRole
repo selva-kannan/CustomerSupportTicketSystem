@@ -1,0 +1,7 @@
+CREATE TABLE UserRole (
+    UserRoleId INT PRIMARY KEY IDENTITY(1,1),
+    UserRoleDesc VARCHAR(255) NOT NULL
+);
+INSERT INTO UserRole (UserRoleDesc) VALUES ('Admin');
+INSERT INTO UserRole (UserRoleDesc) VALUES ('Support Staff');
+INSERT INTO UserRole (UserRoleDesc) VALUES ('Customer');
